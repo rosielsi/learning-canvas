@@ -109,5 +109,5 @@ Makefile
 
 - **DB Name:** `learning_canvas`
 - **DB User:** `postgres` (configure in `application.properties`)
-- **DB Password:** uses `DB_PASSWORD` env var, defaults to `admin`
+- **DB Password:** uses `DB_PASSWORD` env var, defaults to `your db password`
 - **Port:** `3000`
